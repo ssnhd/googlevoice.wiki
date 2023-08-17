@@ -1,4 +1,4 @@
-## 出售 GV｜美国实体 SIM 卡｜ChatGPT｜Apple ID｜TG｜苹果礼品卡
+**出售 GV｜美国实体 SIM 卡｜ChatGPT｜Apple ID｜TG｜苹果礼品卡**
 
 - TG 商店：[@GVStore](https://t.me/gvstore)（打开点击 `Preview channel` 可网页预览）
 - TG 客服：[@GV188](https://t.me/GV188) （北美Tim）
